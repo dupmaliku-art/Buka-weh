@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Fitri Liani 🎂</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,sans-serif;overflow-x:hidden;
+background:linear-gradient(135deg,#ffd6e7,#dceeff);display:flex;align-items:center;justify-content:center;padding:20px}
+.card{position:relative;max-width:650px;width:100%;background:#ffffffee;border-radius:28px;padding:30px;
+box-shadow:0 15px 45px #0002;text-align:left;animation:pop .8s ease}
+h1{text-align:center;color:#e94f87;font-size:30px;margin:0 0 22px}
+p{font-size:16px;line-height:1.75;margin:17px 0}
+.heart{text-align:center;font-size:35px;animation:pulse 1.3s infinite}
+button{display:block;margin:24px auto 5px;border:0;border-radius:30px;padding:13px 25px;
+background:#e94f87;color:white;font-size:16px;cursor:pointer;box-shadow:0 6px 15px #e94f8755}
+#msg{text-align:center;color:#e94f87;font-weight:bold;min-height:25px}
+.confetti{position:fixed;top:-20px;width:10px;height:18px;animation:fall linear forwards;z-index:5}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.8}}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes pulse{50%{transform:scale(1.2)}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="heart">🎈🎂💖🎂🎈</div>
+<h1>🎉 Happy Birthday, Fitri Liani! 🥳</h1>
+
+<p>Selamat ulang tahun yaa, Fitri! 🥳 Semoga di umur yang baru ini bukan cuma angka yang nambah, tapi juga makin dewasa, makin kuat, makin bijak, dan pastinya makin bahagia.</p>
+
+<p>Semoga semua hal baik yang kamu harapkan bisa satu per satu tercapai. Rezekinya makin lancar, urusannya dimudahkan, sehat selalu, dan dikelilingi orang-orang baik. Kalau ada masalah atau hal yang belum sesuai harapan, semoga kamu tetap kuat dan nggak gampang nyerah.</p>
+
+<p>Tahun baru, usia baru, semoga cerita hidupnya juga makin seru dan penuh hal-hal positif. Yang buruk-buruk dari tahun sebelumnya cukup jadi pelajaran aja, nggak perlu dibawa terus. 😄</p>
+
+<p>Pokoknya, semoga Fitri Liani yang sekarang bisa jadi versi yang lebih baik dari Fitri Liani yang kemarin. Tetap jadi diri sendiri, tetap rendah hati, dan jangan lupa bahagia! ❤️</p>
+
+<p>Selamat ulang tahun sekali lagi, Fitri Liani! 🎂🎉 Semoga panjang umur, sehat selalu, makin sukses, makin bahagia, dan semua impian baiknya segera terwujud. Aamiin! 🤲✨</p>
+
+<button onclick="celebrate()">🎊 Klik buat kejutan 🎊</button>
+<div id="msg"></div>
+</div>
+
+<script>
+function celebrate(){
+ document.getElementById("msg").textContent="🎉 Yeay! Selamat ulang tahun, Fitri Liani! Semoga harimu penuh kebahagiaan! ❤️";
+ for(let i=0;i<100;i++){
+   let c=document.createElement("div"); c.className="confetti";
+   c.style.left=Math.random()*100+"vw";
+   c.style.animationDuration=(2+Math.random()*3)+"s";
+   c.style.transform="rotate("+Math.random()*360+"deg)";
+   c.style.background=["#ff4f81","#ffd166","#5dade2","#9b59b6","#2ecc71"][Math.floor(Math.random()*5)];
+   document.body.appendChild(c);
+   setTimeout(()=>c.remove(),5500);
+ }
+}
+</script>
+</body>
+</html>
